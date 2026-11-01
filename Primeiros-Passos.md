@@ -1,6 +1,5 @@
 *[English](Getting-Started)*
 
-# Primeiros Passos
 
 Do clone do repositório até um MSX na tela. Cada passo aponta para uma página
 com mais detalhes.

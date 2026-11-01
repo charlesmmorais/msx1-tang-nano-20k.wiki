@@ -1,6 +1,5 @@
 *[English](Building)*
 
-# Compilação
 
 Você precisa antes do `bios/msx_rom.mem` ([[Primeiros passos|Primeiros-Passos]],
 passo 2). A ROM fica dentro do bitstream, então compile de novo sempre que mudá-la.

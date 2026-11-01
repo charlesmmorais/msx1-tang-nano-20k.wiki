@@ -1,6 +1,5 @@
 *[English](Hardware-Testing)*
 
-# Teste na Placa
 
 O projeto passou na síntese e na simulação, mas **ainda não rodou numa
 placa**. Esta página é o roteiro para colocá-lo para funcionar. Conte o que

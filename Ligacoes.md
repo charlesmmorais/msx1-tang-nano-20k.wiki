@@ -1,6 +1,5 @@
 *[English](Wiring)*
 
-# Ligações
 
 HDMI e microSD usam os conectores da placa. Só o **teclado PS/2** e a **saída
 de áudio** precisam de fios.

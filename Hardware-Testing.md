@@ -1,6 +1,5 @@
 *[Português](Teste-na-Placa)*
 
-# Hardware Testing
 
 The design has passed synthesis and simulation but **has not run on a board
 yet**. This page is the bring-up checklist. Please report what you see in an

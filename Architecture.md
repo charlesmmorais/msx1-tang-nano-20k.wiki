@@ -1,6 +1,5 @@
 *[Português](Arquitetura)*
 
-# Architecture
 
 ```
             ┌──────────────────────────── 27 MHz system clock ───────────────────────────┐

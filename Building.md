@@ -1,6 +1,5 @@
 *[Português](Compilacao)*
 
-# Building
 
 You need `bios/msx_rom.mem` first ([[Getting Started]], step 2). The ROM is
 stored inside the bitstream, so build again whenever you change it.

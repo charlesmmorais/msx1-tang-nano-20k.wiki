@@ -1,6 +1,5 @@
 *[English](Simulation)*
 
-# Simulação
 
 A máquina inteira pode ser simulada com o [Icarus Verilog](https://steveicarus.github.io/iverilog/):
 CPU, ROM, controlador da SDRAM (com um modelo da SDRAM), VDP, PSG, PPI e o

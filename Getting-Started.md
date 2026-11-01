@@ -1,6 +1,5 @@
 *[Português](Primeiros-Passos)*
 
-# Getting Started
 
 From a fresh clone to an MSX on your screen. Each step links to a page with
 more detail.

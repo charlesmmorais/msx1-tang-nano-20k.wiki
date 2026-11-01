@@ -1,6 +1,5 @@
 *[Português](Ligacoes)*
 
-# Wiring
 
 HDMI and microSD use the connectors on the board. Only the **PS/2 keyboard**
 and the **audio output** need wiring.
